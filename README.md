@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+# bloom17
+
+A new Flutter project.
+=======
 # PAB_MINPRO_1
 ## FATHINATUZ ZAINA (2409116016)
 ### Bloom17 - Flutter CRUD App
@@ -45,3 +50,4 @@ Proyek ini dibuat untuk memenuhi ketentuan Mini Project 1 praktikum Pemrograman 
 #### Delete Product
 <img width="1918" height="1198" alt="Screenshot 2026-02-28 225553" src="https://github.com/user-attachments/assets/45124e80-7030-4331-be27-942fe6dabb0c" />
 
+>>>>>>> 9a604e3b7b684559d9dbe3448115e0a217ea994d
